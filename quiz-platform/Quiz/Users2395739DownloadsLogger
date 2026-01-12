@@ -1,0 +1,37 @@
+2025-11-17T12:09:36.349+05:30  INFO 9680 --- [Quiz] [restartedMain] com.example.quiz.QuizApplication         : Starting QuizApplication using Java 21.0.7 with PID 9680 (C:\Users\2395739\eclipse-workspace\Quiz\target\classes started by 2395739 in C:\Users\2395739\eclipse-workspace\Quiz)
+2025-11-17T12:09:36.350+05:30  INFO 9680 --- [Quiz] [restartedMain] com.example.quiz.QuizApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-17T12:09:36.561+05:30  INFO 9680 --- [Quiz] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-17T12:09:36.571+05:30  INFO 9680 --- [Quiz] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7 ms. Found 1 JPA repository interface.
+2025-11-17T12:09:36.633+05:30  INFO 9680 --- [Quiz] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-11-17T12:09:36.634+05:30  INFO 9680 --- [Quiz] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-17T12:09:36.634+05:30  INFO 9680 --- [Quiz] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-11-17T12:09:36.663+05:30  INFO 9680 --- [Quiz] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-17T12:09:36.664+05:30  INFO 9680 --- [Quiz] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 313 ms
+2025-11-17T12:09:36.688+05:30  INFO 9680 --- [Quiz] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-17T12:09:36.690+05:30  INFO 9680 --- [Quiz] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-17T12:09:36.698+05:30  INFO 9680 --- [Quiz] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-17T12:09:36.699+05:30  INFO 9680 --- [Quiz] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2025-11-17T12:09:36.712+05:30  INFO 9680 --- [Quiz] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52fabd23
+2025-11-17T12:09:36.712+05:30  INFO 9680 --- [Quiz] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2025-11-17T12:09:36.713+05:30  INFO 9680 --- [Quiz] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 8.0.41
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-17T12:09:36.749+05:30  INFO 9680 --- [Quiz] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-17T12:09:36.764+05:30  INFO 9680 --- [Quiz] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-17T12:09:36.822+05:30  WARN 9680 --- [Quiz] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-17T12:09:36.833+05:30  INFO 9680 --- [Quiz] [restartedMain] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-11-17T12:09:36.905+05:30  INFO 9680 --- [Quiz] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-11-17T12:09:36.917+05:30  INFO 9680 --- [Quiz] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-11-17T12:09:36.919+05:30  INFO 9680 --- [Quiz] [restartedMain] com.example.quiz.QuizApplication         : Started QuizApplication in 0.598 seconds (process running for 181.25)
+2025-11-17T12:09:36.920+05:30  INFO 9680 --- [Quiz] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2025-11-17T12:10:23.674+05:30  INFO 9680 --- [Quiz] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-11-17T12:10:23.676+05:30  INFO 9680 --- [Quiz] [Thread-11] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-17T12:10:23.684+05:30  INFO 9680 --- [Quiz] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-17T12:10:23.686+05:30  INFO 9680 --- [Quiz] [Thread-11] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-17T12:10:23.687+05:30  INFO 9680 --- [Quiz] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2025-11-17T12:10:23.691+05:30  INFO 9680 --- [Quiz] [Thread-11] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
