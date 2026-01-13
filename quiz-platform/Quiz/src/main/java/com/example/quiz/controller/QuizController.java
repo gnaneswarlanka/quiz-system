@@ -21,13 +21,15 @@ import com.example.quiz.exception.AllExceptions.QuizNotFoundException;
 import com.example.quiz.model.Questions;
 import com.example.quiz.model.Quiz;
 import com.example.quiz.service.QuizService;
+import com.example.quiz.service.QuizServiceImpl;
 
 @RestController
 @RequestMapping("quiz")
 public class QuizController {
 	
 	@Autowired
-	private QuizService quizService;
+	private QuizServiceImpl quizService;
+	
 	
 private static final Logger log = LoggerFactory.getLogger(QuizController.class);
 
@@ -52,12 +54,19 @@ private static final Logger log = LoggerFactory.getLogger(QuizController.class);
 	@DeleteMapping("/delete/{id}")
 	public ResponseEntity<String> deleteQuiz(@PathVariable long id) {
 		return new ResponseEntity<>(quizService.deleteQuiz(id),HttpStatus.OK);
+	}	
+	@PostMapping("/questions")
+	public Questions addQuestion(@RequestBody Questions question) {
+	    return quizService.addQuestion(question);
 	}
 
-	
-	@PostMapping("/{quizId}/questions")
-	public Questions addQuestion(@PathVariable Long quizId, @RequestBody Questions question) {
-	    return quizService.addQuestionToQuiz(quizId, question);
+	@PutMapping("/question/update/{id}")
+	public Questions updateQuestion(@RequestBody Questions question, @PathVariable long id) {
+		return quizService.updateQuestion(question, id);
 	}
 
+	@DeleteMapping("/question/delete/{id}")
+	public String delete(@PathVariable long id) {
+		return quizService.deleteQuestion(id);
+	}
 }

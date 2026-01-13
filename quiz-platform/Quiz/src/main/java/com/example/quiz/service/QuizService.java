@@ -17,7 +17,8 @@ public interface QuizService {
 	
 	String deleteQuiz(long id);
 	
-	Questions addQuestionToQuiz(long quizId,Questions question );
+	Questions addQuestion(Questions question );
+	
 
 	
 }

@@ -27,18 +27,8 @@ public class QuizServiceImpl implements QuizService{
 		return quizDao.save(quiz);
 	}
 	
-	public Questions addQuestionToQuiz(long quizId,Questions question ) {
-		//call question service to create question
-		Questions createdQuestion= questionClient.create(question);
-		//call the quiz associated with the given id
-		Quiz quiz=quizDao.findById(quizId).orElseThrow(()->new QuizNotFoundException("No quiz with the given ID found"));
-		// add it up 
-		if (quiz.getQuestions() == null) {
-			quiz.setQuestions(new ArrayList<>()); 
-			}
-		quiz.getQuestions().add(createdQuestion);
-		quizDao.save(quiz);
-		return createdQuestion;
+	public Questions addQuestion(Questions question) {
+		return questionClient.create(question);
 	}
 	//Exception type 1
 	public List<Quiz> getAll(){
@@ -47,12 +37,6 @@ public class QuizServiceImpl implements QuizService{
 		if(quizzes.isEmpty()) {
 			throw new NoQuizzesFoundException("None Found");
 		}
-//		List<Quiz> updatedQuizzes =new ArrayList<>();
-//		for(Quiz quiz:quizzes) {
-//			quiz.setQuestions(questionClient.getAllquestionsByQuizId(quiz.getId()));
-//			updatedQuizzes.add(quiz);
-//		}                                                                                                                                                                   
-		//it denotes an empty set [] if none found, hence a seperate throw exception code is req.
 
 		return quizzes.stream()
 			.map(quiz->
@@ -76,9 +60,17 @@ public class QuizServiceImpl implements QuizService{
 		old.setTitle(quiz.getTitle());
 		return quizDao.save(old);
 	}
+	
+	public Questions updateQuestion(Questions questions, long id) {
+		return questionClient.updateQuestion(questions, id);
+	}
 	public String deleteQuiz(long id) {
 		Quiz old=quizDao.findById(id).orElseThrow(()->new QuizNotFoundException("Quiz not found to delete"));
 		quizDao.deleteById(old.getId());
 		return "Deleted successfully";
+	}
+	
+	public String deleteQuestion(long id) {
+		return questionClient.delete(id);
 	}
 }
